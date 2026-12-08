@@ -2,6 +2,7 @@
 .gradle
 /local.properties
 /.idea/caches
+/releasekey.jks
 /.idea/libraries
 /.idea/modules.xml
 /.idea/workspace.xml
